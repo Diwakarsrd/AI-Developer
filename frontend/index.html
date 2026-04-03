@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="
+      default-src 'self';
+      script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:;
+      style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+      font-src 'self' https://fonts.gstatic.com data:;
+      connect-src 'self' http://localhost:* ws://localhost:* wss://localhost:* https://api.openai.com https://api.anthropic.com https://generativelanguage.googleapis.com https://api.mistral.ai https://api.cohere.ai https://api.groq.com https://api.together.xyz https://openrouter.ai https://api.deepseek.com https://api.sarvam.ai https://cloud.olakrutrim.com http://localhost:11434;
+      img-src 'self' data: blob:;
+      worker-src 'self' blob:;
+    " />
+    <title>AI Developer</title>
+    <meta name="description" content="Autonomous AI coding platform" />
+
+    <!--
+      Fonts: try Google Fonts first (when online), fall back to system fonts.
+      The CSS font-family stack below provides a good offline experience.
+      In production Electron builds you may want to bundle fonts — see README.
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600&family=Geist:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+
+    <style>
+      /* Ensure app renders correctly even if fonts haven't loaded */
+      :root {
+        --font-mono: 'Geist Mono', 'Cascadia Code', 'Fira Code', 'JetBrains Mono',
+                     'SF Mono', 'Consolas', 'Lucida Console', monospace;
+        --font-sans: 'Geist', 'SF Pro Display', '-apple-system', 'BlinkMacSystemFont',
+                     'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      }
+      html, body {
+        margin: 0; padding: 0;
+        background: #0d0d0f;
+        overflow: hidden;
+        /* Prevent flash of unstyled content */
+        visibility: hidden;
+        animation: reveal 0s .05s forwards;
+      }
+      @keyframes reveal { to { visibility: visible; } }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

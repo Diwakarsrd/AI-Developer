@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="112" fill="#0d0d0f"/>
+
+  <!-- Blue gradient square -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon card -->
+  <rect x="96" y="96" width="320" height="320" rx="64" fill="url(#bg)"/>
+  <rect x="96" y="96" width="320" height="160" rx="64" fill="url(#glow)"/>
+
+  <!-- "AI" text -->
+  <text
+    x="256" y="296"
+    font-family="'Geist','SF Pro Display','Helvetica Neue',sans-serif"
+    font-size="148"
+    font-weight="800"
+    fill="white"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    letter-spacing="-4"
+  >AI</text>
+</svg>

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-electron/
+frontend/dist/
+.env
+.DS_Store
+*.log
+assets/icons/
+assets/icon.iconset/
